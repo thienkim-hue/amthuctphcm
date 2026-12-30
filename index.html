@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <title>Ẩm thực TPHCM</title>
+    <style>
+        .card:hover {
+          text-decoration: underline;
+          font-weight: bold;
+          transform: scale(1.1);
+        }
+        body {
+          background-color: rgb(129, 184, 235);
+        }
+        .nenthu {
+          text-align: center;
+          color: rgb(40, 30, 245);
+        }
+        
+      </style>
+</head>
+<body>
+    <header>
+        <div class="container-fluid p-5 bg-primary text-white text-center">
+            <h1>Ẩm thực TPHCM</h1> 
+          </div>
+        </header>
+        <div class="container mt-3  p-3">
+            <div class="row">     
+            <!-- nav -->
+            <nav class="navbar navbar-expand-lg bg-primary"-tertiary >
+                <div class="container-fluid">
+                  <a class="navbar-brand " href="#"><i class="bi bi-house-door-fill"></i>Giới thiệu</a>
+                  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                  </button>
+                  <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                      <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="douongamthuctphcm.html">Đồ uống</a>
+                      </li>
+                      <li class="nav-item">
+                        <a class="nav-link" href="danhgia.html">Đánh giá</a>
+                      </li>
+                      <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                          Them
+                        </a>
+                        <ul class="dropdown-menu">
+                          <li><a class="dropdown-item" href="#">Địa điểm</a></li>
+                          <li><a class="dropdown-item" href="#"><i class="bi bi-link-45deg"></i>Link</a></li>
+                          <li><hr class="dropdown-divider"></li>
+                          <li><a class="dropdown-item" href="#">Đặt đồ ăn</a></li>
+                        </ul>
+                    </ul>
+                    <form class="d-flex" role="search">
+                      <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+                      <button class="btn btn-outline-success" type="submit">Search</button>
+                    </form>
+                  </div>
+                </div>
+              </nav>
+              <!-- nav -->
+               <!-- carousel -->
+           <div class="row mt-3">
+            <div id="carouselExampleInterval" class="carousel slide" data-bs-ride="carousel">
+              <div class="carousel-inner">
+                <div class="carousel-item active" data-bs-interval="2000">
+                  <img src="img/amthuc1.png" class="d-block w-100" alt="..." height="550px">
+                </div>
+                <div class="carousel-item" data-bs-interval="2000">
+                  <img src="img/amthuc2.jpg" class="d-block w-100" alt="..." height="550px">
+                </div>
+                <div class="carousel-item" data-bs-interval="2000">
+                  <img src="img/amthuc3.jpg" class="d-block w-100" alt="..." height="550px">
+                </div>
+              </div>
+              <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+              </button>
+              <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+              </button>
+            </div>
+          </div>
+            <!-- carousel --> 
+            </div>
+
+            <div class="row mt-5">
+                <h1 class="nenthu">Món biểu tượng nên thử</h1>
+                <div class="col-md-3">
+                  <div class="card">
+                    <img src="img/comtam.webp" alt="" class="w-100 fit-image" height="300px">
+                    <div class="card-body">
+                      <h4>Cơm tấm</h4>
+                        Cơm hạt vỡ ăn cùng <strong>sườn nướng, bì, 
+                        chả trứng,</strong> đồ chua và nước mắm kẹo. 
+                        Một số địa chỉ được nhắc nhiều gồm <strong>Cơm tấm Ba Ghiền</strong> 
+                        (84 Đặng Văn Ngữ, Phú Nhuận) hoặc chuỗi <strong>Cơm tấm Phúc Lộc Thọ.</strong>
+                        Giá phổ biến thường dao động <strong> từ 25.000đ - 70.000đ</strong> 
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-3">
+                  <div class="card">
+                    <img src="img/banhmi.jpg" alt="" class="w-100 fit-image" height="300px">
+                    <div class="card-body">
+                      <h4>Bánh mì</h4>
+                      là món ăn đường phố <strong> biểu tượng của Việt Nam,</strong> nổi bật 
+                      với lớp vỏ giòn rụm, ruột mềm xốp kẹp nhân mặn – 
+                      chua – cay – béo hài hòa,
+                       nhân biến hóa đủ kiểu từ <strong> thịt nguội,
+                      chả cá,</strong> khô bò đến phá lấu hoặc bánh mì chảo.
+                      Giá phổ biến thường dao động <strong> từ 15.000đ - 50.000đ</strong> 
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-3">
+                  <div class="card">
+                    <img src="img/monnuoc.jpg" alt="" class="w-100 fit-image" height="300px">
+                    <div class="card-body">
+                      <h4>Món nước</h4>
+                      các món ăn có phần nước dùng nóng<strong> (như bún bò, bún riêu, phở, 
+                      hủ tiếu, bánh canh, mì, canh/lẩu).</strong>Món nước phổ biến như <strong> bún bò 
+                      giá dao động từ 25.000đ-85.000đ, bún riêu dao động từ 25.000đ-40.000đ
+                      phở dao động từ 30.000đ-130.000đ, hủ tiếu dao động từ 20.000đ-50.000đ</strong>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-3">
+                  <div class="card">
+                    <img src="img/xoiman.png" alt="" class="w-100 fit-image" height="300px">
+                    <div class="card-body">
+                      <h4>Xôi mặn</h4>
+                      là món xôi thập cẩm đậm đà, no lâu đặc trưng của ẩm thực
+                      Sài Gòn (Thành phố Hồ Chí Minh), nổi bật với <strong> phần nếp dẻo thơm </strong>
+                      ăn kèm nhiều loại <strong> topping mặn - béo - giòn </strong>và nước chan/nước 
+                      sốt đặc trưng. Giá xôi mặn tại TP. HCM thường dao động <strong> khoảng 15.000đ – 40.000đ</strong>
+                    </div>
+                  </div>
+                </div>
+                </div>
+                <div class="row mt-5">
+                    <div class="col-md-3">
+                      <div class="card">
+                        <img src="img/haisannuong.jpg" alt="" class="w-100 fit-image" height="300px">
+                        <div class="card-body">
+                          <h4>Hải sản nướng</h4>
+                          Các món hải sản nướng phổ biến như <strong>tôm, mực, bạch tuột, hàu, sò, ốc, cá, nghêu,   cua.</strong>
+                          Tôm có giá phổ biến dao động <strong> từ 70.000-290.000đ</strong>, mực <strong> từ 169.000đ-309.000đ</strong>,
+                          ốc mọi loại <strong>từ 25.000đ-480.000đ</strong>, bạch tuột <strong>từ 80.000đ-265.000đ</strong>, cua <strong>
+                          từ 300.000đ-600.000đ</strong>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-md-3">
+                      <div class="card">
+                        <img src="img/banhxeo.webp" alt="" class="w-100 fit-image" height="300px">
+                        <div class="card-body">
+                          <h4>Bánh xèo</h4>
+                          là món bánh truyền thống nổi tiếng của Việt Nam,
+                          làm từ <strong> bột gạo pha loãng có màu vàng nghệ và chiên giòn trên chảo nóng,</strong> 
+                          với tên gọi bắt nguồn từ âm thanh "xèo xèo" khi đổ bột vào dầu.
+                          Giá phổ biến thường dao động khoảng <strong> từ 3.000đ - 150.000đ</strong>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-md-3">
+                      <div class="card">
+                        <img src="img/goicuon.jpg" alt="" class="w-100 fit-image" height="300px">
+                        <div class="card-body">
+                          <h4>Gỏi cuốn</h4>
+                          là món cuốn tươi truyền thống nổi tiếng của ẩm thực Việt Nam, 
+                          <strong> gồm tôm, thịt, bún và rau sống</strong> 
+                          cuộn chặt trong lớp bánh tráng mỏng với nước chấm tương đậu phộng béo bùi 
+                          nước mắm chua ngọt hoặc mắm nêm pha tỏi, ớt, thơm/dứa.
+                          Giá phổ biến dao động<strong> từ 8.000đ-26.000đ</strong>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-md-3">
+                      <div class="card">
+                        <img src="img/che.jpg" alt="" class="w-100 fit-image" height="300px">
+                        <div class="card-body">
+                          <h4>Chè món ngọt</h4>
+                          là món tráng miệng ngọt truyền thống của Việt Nam, 
+                          có thể <strong> ăn nóng hoặc lạnh </strong>(trong chén hoặc ly) tùy loại, 
+                          kết hợp <strong> đậu, hạt, củ quả, thạch và thường thêm nước cốt dừa.</strong>
+                          Giá mọi chè món ngọt phổ biến thường dao động khoảng <strong>từ 15.000đ - 45.000đ</strong> 
+                        </div>
+                      </div>
+                    </div>
+                    </div>
+            <div class="row mt-5">
+                <h1 class="nenthu">Top 8 món ngon độc đáo</h1>
+                <div class="col-md-3">
+                  <div class="card">
+                    <img src="img/phalaude.webp" alt="" class="w-100 fit-image" height="300px">
+                    <div class="card-body">
+                      <h4>Phá lẩu dê</h4>
+                        là biến tấu lạ miệng của phá lấu Sài Gòn khi dùng nội tạng/lòng 
+                        dê thay cho heo hay bò, thường <strong> hầm cùng ngũ vị hương, gia vị 
+                        thơm và nước dừa</strong> (tùy quán sẽ đậm mùi thảo mộc hoặc béo nhẹ), 
+                        <strong>ăn kèm bánh mì, bún tươi hoặc mì.</strong>
+                        Giá phổ biến thường dao động <strong> từ 35.000đ - 140.000đ</strong> 
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-3">
+                  <div class="card">
+                    <img src="img/changaquaithu.jfif" alt="" class="w-100 fit-image" height="300px">
+                    <div class="card-body">
+                      <h4>Chân gà quái thú</h4>
+                      là món ăn vặt và mồi nhậu quen thuộc ở Sài Gòn, 
+                      nổi bật với <strong> lớp da phồng giòn rụm bên ngoài, sần sật bên 
+                      trong và áo sốt mắm tỏi ớt hoặc chua ngọt cay,</strong>
+                      mang đến cảm giác <strong> vừa cay nồng, vừa thơm lừng</strong> khi thưởng thức.
+                      Giá phổ biến thường dao động <strong> từ 70.000đ - 200.000đ</strong> 
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-3">
+                  <div class="card">
+                    <img src="img/echchiennup.jpg" alt="" class="w-100 fit-image" height="300px">
+                    <div class="card-body">
+                      <h4>Ếch chiên rơm núp lùm</h4>
+                      là món thịt ếch chiên giòn được phủ kín bởi lớp 
+                      <strong>"rơm"</strong>, rau sống và dưa leo, làm từ <strong> sả xé sợi chiên vàng rụm, thơm nồng</strong>
+                      Không chỉ hấp dẫn về hương vị, món ăn còn được trình bày bắt mắt, 
+                      tạo sự thích thú ngay cái nhìn đầu tiên. 
+                      Giá phổ biến thường dao động <strong> từ 99.000đ - 149.000đ</strong> 
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-3">
+                  <div class="card">
+                    <img src="img/comgatrummen.jfif" alt="" class="w-100 fit-image" height="300px">
+                    <div class="card-body">
+                      <h4>Cơm gà trùm mền</h4>
+                      là phần cơm chiên hoặc cơm trắng ăn kèm gà <strong> (đùi tỏi chiên 
+                      nước mắm, mắm tỏi,</strong> ức gà, da gà...) được phủ nguyên lớp <strong> trứng 
+                      chiên mỏng/trứng ốp lên trên,</strong> kết hợp với cơm nóng hổi và nước chấm đậm đà.
+                      Giá phổ biến thường dao động <strong> từ 25.000đ - 39.000đ</strong>
+                    </div>
+                  </div>
+                </div>
+                </div>
+                <div class="row mt-5">
+                  <div class="col-md-3">
+                  <div class="card">
+                    <img src="img/vunuchandai.jfif" alt="" class="w-100 fit-image" height="300px">
+                    <div class="card-body">
+                      <h4>Vũ nữ chân dài chiên </h4>
+                         là món đặc sản miền Tây làm từ <strong> khô nhái</strong> (nhái đồng nhỏ tẩm ướp, 
+                         phơi nắng) chiên giòn rồi đảo cùng áo lớp <strong> sốt nước mắm tỏi ớt mặn ngọt,</strong> tạo nên 
+                         vị đậm đà,thơm lừng,<strong> ăn được cả xương lẫn thịt.</strong> Vị giòn rụm của khô nhái kết hợp với mùi gia vị dậy hương
+                        Giá khoảng<strong> từ 99.000đ </strong> 
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-3">
+                  <div class="card">
+                    <img src="img/dexoixa2.webp" alt="" class="w-100 fit-image" height="300px">
+                    <div class="card-body">
+                      <h4>Dê xối sả</h4>
+                      là món ăn đặc sản nổi tiếng ở các quán nhậu và nhà hàng 
+                      Việt Nam, kết hợp <strong> thịt dê tơ mềm ngọt với lớp sả chiên giòn rụm, thơm nồng</strong> 
+                      (thường dùng kèm rau sống, bánh tráng và chao hoặc tương/muối tiêu chanh).
+                      Giá phổ biến thường dao động <strong> từ 159.000đ - 210.000đ</strong> 
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-3">
+                  <div class="card">
+                    <img src="img/dauhu.jpg" alt="" class="w-100 fit-image" height="300px">
+                    <div class="card-body">
+                      <h4>Đậu hũ lướt ván </h4>
+                      là cách <strong> chiên đậu nhanh trên chảo nhiều dầu</strong> sao cho <strong> vỏ ngoài 
+                      hơi se vàng, giòn nhẹ mà bên trong vẫn giữ được độ mềm, ẩm và béo ngậy.</strong> 
+                      Tên gọi <strong> "lướt ván"</strong> bắt nguồn từ thao tác lắc chảo nhanh tay để đậu không bị nát hay cháy. 
+                      Giá phổ biến thường dao động <strong> từ 13.500đ - 80.000đ</strong> 
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-3">
+                  <div class="card">
+                    <img src="img/kemchien.jpg" alt="" class="w-100 fit-image" height="300px">
+                    <div class="card-body">
+                      <h4>Kem chiên</h4>
+                      là món tráng miệng vỏ ngoài giòn giòn. Làm từ <strong> viên kem đông lạnh được bọc lớp vỏ 
+                      bột hoặc bánh rồi chiên nhanh</strong> trong dầu nóng, tạo cảm 
+                      giác <strong> nóng giòn bên ngoài nhưng vẫn mát lạnh ở bên trong.</strong>
+                      Giá phổ biến thường dao động <strong> từ 12.000đ - 90.000đ</strong>
+                    </div>
+                  </div>
+                </div>
+                </div>
+                <div class="row mt-5">
+                <h1 class="nenthu">Ẩm thực đường phố</h1>
+                <div class="col-md-3">
+                  <div class="card">
+                    <img src="img/banhtrangtron.png" alt="" class="w-100 fit-image" height="300px">
+                    <div class="card-body">
+                      <h4>Bánh tráng trộn</h4>
+                        là món ăn vặt đường phố nổi tiếng xuất phát từ miền Nam (gắn liền với Sài 
+                        Gòn, lấy cảm hứng từ bánh tráng phơi sương ), kết hợp <strong>
+                        bánh tráng cắt sợi với các vị chua, cay, mặn, ngọt, giòn</strong> trong cùng một phần.
+                        Giá phổ biến thường dao động <strong> từ 15.000đ - 48.000đ</strong> 
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-3">
+                  <div class="card">
+                    <img src="img/xienban.jfif" alt="" class="w-100 fit-image" height="300px">
+                    <div class="card-body">
+                      <h4>Xiên bẩn</h4>
+                      là tên gọi dân dã chỉ các món ăn vặt xiên que chiên hoặc 
+                      nướng giá rẻ —<strong> như cá viên, bò viên, xúc xích, hồ lô, thanh cua, 
+                      lạp xưởng hay rau củ</strong> bán ở vỉa hè, cổng trường học và khu đông người
+                      món này ở miền Bắc cách gọi "xiên bẩn"
+                      Giá phổ biến thường dao động khoảng <strong> từ 15.000đ/xiên</strong> 
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-3">
+                  <div class="card">
+                    <img src="img/bapxao.jpg" alt="" class="w-100 fit-image" height="300px">
+                    <div class="card-body">
+                      <h4>Bắp xào</h4>
+                      là món ăn vặt đường phố quen thuộc ở Việt Nam (đặc biệt phổ 
+                      biến tại Sài Gòn), nổi bật với <strong> vị ngọt tự nhiên của bắp, béo ngậy của 
+                      bơ, thơm hành lá </strong>và mặn cay hài hòa từ tép/ruốc sấy hoặc sa tế 
+                      Giá phổ biến thường dao động khoảng <strong> từ 20.000đ - 60.000đ</strong> 
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-3">
+                  <div class="card">
+                    <img src="img/changasotthai.jfif" alt="" class="w-100 fit-image" height="300px">
+                    <div class="card-body">
+                      <h4>chân gà sốt thái</h4>
+                      là món ăn vặt <strong> chua – cay – mặn – ngọt </strong>rất được ưa chuộng với chân gà rút xương,
+                      xoài non, sả và tắc. Món ăn được nổi bật với <strong> chân gà giòn sần sật hòa quyện cùng sốt sánh 
+                      thơm mùi sả, tỏi, ớt và tắc/me.</strong>
+                      Giá phổ biến thường dao động khoảng <strong> từ 69.000đ - 130.000đ</strong>
+                    </div>
+                  </div>
+                </div>
+                </div>
+        </div>
+        <footer class="py-3 my-4"> 
+        <ul class="nav justify-content-center border-bottom pb-3 mb-3"> 
+          <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">Giới thiệu</a></li> 
+          <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">Món ngon</a></li> 
+          <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">Đánh giá</a></li> 
+           <li class="nav-item">
+          <a href="#" class="nav-link px-2 text-body-secondary">About</a></li> </ul> 
+          <p class="text-center text-body-secondary">© 2026 16.NguyenHuynhThienKim, Web13b1</p> 
+          </footer>
+</body>
+</html>
